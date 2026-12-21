@@ -1,0 +1,14 @@
+{
+  "baseline-live.json": "controller-baseline.js",
+  "candidate-live.json": "controller-candidate-apc-first-startup.js",
+  "holdout-live.json": [
+    "controller-baseline.js",
+    "controller-candidate-apc-first.js"
+  ],
+  "official-starter-live.json": [
+    "controller-baseline.js",
+    "controller-candidate-apc-first.js"
+  ],
+  "path-only-live.json": "controller.js",
+  "path-only-starter-live.json": "controller.js"
+}

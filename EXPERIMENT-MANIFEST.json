@@ -1,0 +1,84 @@
+[
+  {
+    "report": "results/baseline-live.json",
+    "report_sha256": "fa49fcbc6973f3bf67917c81cd110524eb249aa0ffd5f67b8b806b2a2b6d2550",
+    "controllers_at_execution": [
+      {
+        "source": "controller-baseline.js",
+        "sha256": "907037dc959d38d5ba152c4f7bc8a6e9498a2e5949f4cdacf5cd6fc3363ab418",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  },
+  {
+    "report": "results/candidate-live.json",
+    "report_sha256": "d5abd7aee348bdf311f85d1c436d02d96eb38c75ec19cbba02a4511621cf9c25",
+    "controllers_at_execution": [
+      {
+        "source": "controller-candidate-apc-first-startup.js",
+        "sha256": "266382f237eecc2139d3579dc05337c8b04c127b766cb17d042eeb023d2152c5",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": true
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  },
+  {
+    "report": "results/holdout-live.json",
+    "report_sha256": "50d7e1203d580e0b902f50e6b85fb96f1bf6ddf0380e5ac9c0bc607d8fb6b63c",
+    "controllers_at_execution": [
+      {
+        "source": "controller-baseline.js",
+        "sha256": "907037dc959d38d5ba152c4f7bc8a6e9498a2e5949f4cdacf5cd6fc3363ab418",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      },
+      {
+        "source": "controller-candidate-apc-first.js",
+        "sha256": "570372a7b5601be818dca49e301755339f57fd036bd5766f155e4f6582348da8",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  },
+  {
+    "report": "results/official-starter-live.json",
+    "report_sha256": "fe464d527da942bc996d45ce97dc55a459977a4c3864e5f1941ef26b2f4011f1",
+    "controllers_at_execution": [
+      {
+        "source": "controller-baseline.js",
+        "sha256": "907037dc959d38d5ba152c4f7bc8a6e9498a2e5949f4cdacf5cd6fc3363ab418",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      },
+      {
+        "source": "controller-candidate-apc-first.js",
+        "sha256": "570372a7b5601be818dca49e301755339f57fd036bd5766f155e4f6582348da8",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  },
+  {
+    "report": "results/path-only-live.json",
+    "report_sha256": "1f3bc2e94498983bb32c1e0b3391ce2a4ffe4a5ab659b48007367b19d03285e4",
+    "controllers_at_execution": [
+      {
+        "source": "controller.js",
+        "sha256": "d24df698504f30b39f8cbf5103e152d01fe462e50ffcdac64f7ba34ebda981d1",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  },
+  {
+    "report": "results/path-only-starter-live.json",
+    "report_sha256": "c98023d838b8c8b045dc3bbd18893567032dd143799bd560ed29a7d06dfefbef",
+    "controllers_at_execution": [
+      {
+        "source": "controller.js",
+        "sha256": "d24df698504f30b39f8cbf5103e152d01fe462e50ffcdac64f7ba34ebda981d1",
+        "stage_reconstructed_from_recorded_one_line_startup_edit": false
+      }
+    ],
+    "warning": "Historical file=controller.js is a stage label; use this mapping, not the current path."
+  }
+]

@@ -1,0 +1,4612 @@
+{
+  "offlineOnly": true,
+  "rulesVersion": "s3.0.1",
+  "rulesHash": "9b40fd0b",
+  "liveHash": "9b40fd0b",
+  "sdkVersion": "s3.0.0",
+  "terrainCompatibilityOverride": {
+    "heightClamp": true
+  },
+  "seedStart": 21,
+  "seedCount": 20,
+  "opponents": [
+    "brawler",
+    "holder",
+    "random",
+    "hunter"
+  ],
+  "sides": [
+    0,
+    1
+  ],
+  "houseSeed": 7,
+  "stats": [
+    {
+      "file": "controller-baseline.js",
+      "games": 160,
+      "wins": 122,
+      "losses": 38,
+      "draws": 0,
+      "errors": 0,
+      "aborted": 0,
+      "verified": 160,
+      "verificationFailed": 0,
+      "refused": 31584,
+      "refusalReasons": {
+        "startup": 25600,
+        "aim": 5984
+      },
+      "dealt": 55408,
+      "taken": 56989,
+      "perOpponent": {
+        "brawler": {
+          "wins": 32,
+          "losses": 8,
+          "draws": 0
+        },
+        "holder": {
+          "wins": 34,
+          "losses": 6,
+          "draws": 0
+        },
+        "random": {
+          "wins": 31,
+          "losses": 9,
+          "draws": 0
+        },
+        "hunter": {
+          "wins": 25,
+          "losses": 15,
+          "draws": 0
+        }
+      },
+      "perFamily": {},
+      "gamesDetail": [
+        {
+          "opponent": "brawler",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 197,
+          "outcome": "losses",
+          "ticks": 1791,
+          "reason": "eliminated",
+          "score": [
+            2858,
+            537
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 189,
+          "outcome": "losses",
+          "ticks": 1879,
+          "reason": "eliminated",
+          "score": [
+            603,
+            3240
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 4795,
+          "reason": "hill_locked",
+          "score": [
+            32,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 178,
+          "outcome": "wins",
+          "ticks": 2422,
+          "reason": "eliminated",
+          "score": [
+            0,
+            632
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 202,
+          "outcome": "wins",
+          "ticks": 1744,
+          "reason": "eliminated",
+          "score": [
+            3322,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 170,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            8252,
+            9166
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 237,
+          "outcome": "losses",
+          "ticks": 1599,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 176,
+          "outcome": "losses",
+          "ticks": 1669,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 169,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            17368,
+            7844
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 180,
+          "outcome": "wins",
+          "ticks": 1388,
+          "reason": "eliminated",
+          "score": [
+            1476,
+            4528
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 204,
+          "outcome": "wins",
+          "ticks": 3347,
+          "reason": "eliminated",
+          "score": [
+            14976,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 181,
+          "outcome": "losses",
+          "ticks": 1755,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 183,
+          "outcome": "losses",
+          "ticks": 1852,
+          "reason": "eliminated",
+          "score": [
+            2358,
+            313
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 238,
+          "outcome": "wins",
+          "ticks": 1331,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3069
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 171,
+          "outcome": "wins",
+          "ticks": 1505,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 172,
+          "outcome": "wins",
+          "ticks": 1241,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 164,
+          "outcome": "wins",
+          "ticks": 4701,
+          "reason": "hill_locked",
+          "score": [
+            12200,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 184,
+          "outcome": "losses",
+          "ticks": 4800,
+          "reason": "hp",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 166,
+          "outcome": "wins",
+          "ticks": 1274,
+          "reason": "eliminated",
+          "score": [
+            3964,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 168,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            6156,
+            17428
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 199,
+          "outcome": "wins",
+          "ticks": 1966,
+          "reason": "eliminated",
+          "score": [
+            7448,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 187,
+          "outcome": "wins",
+          "ticks": 3870,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            26960
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 171,
+          "outcome": "losses",
+          "ticks": 1299,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 167,
+          "outcome": "wins",
+          "ticks": 1537,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 167,
+          "outcome": "wins",
+          "ticks": 1545,
+          "reason": "eliminated",
+          "score": [
+            3240,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 172,
+          "outcome": "wins",
+          "ticks": 2092,
+          "reason": "eliminated",
+          "score": [
+            0,
+            5998
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 179,
+          "outcome": "wins",
+          "ticks": 1268,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 248,
+          "outcome": "wins",
+          "ticks": 1858,
+          "reason": "eliminated",
+          "score": [
+            0,
+            1084
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 182,
+          "outcome": "wins",
+          "ticks": 4401,
+          "reason": "hill_locked",
+          "score": [
+            16748,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 217,
+          "outcome": "wins",
+          "ticks": 4481,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            18204
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 166,
+          "outcome": "wins",
+          "ticks": 4761,
+          "reason": "hill_locked",
+          "score": [
+            17844,
+            7932
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 168,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            6924,
+            17740
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 201,
+          "outcome": "wins",
+          "ticks": 1469,
+          "reason": "eliminated",
+          "score": [
+            2520,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 183,
+          "outcome": "wins",
+          "ticks": 1112,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 222,
+          "outcome": "wins",
+          "ticks": 4756,
+          "reason": "hill_locked",
+          "score": [
+            5556,
+            684
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 199,
+          "outcome": "wins",
+          "ticks": 1269,
+          "reason": "eliminated",
+          "score": [
+            0,
+            1930
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 188,
+          "outcome": "wins",
+          "ticks": 1070,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 1839,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 215,
+          "outcome": "wins",
+          "ticks": 4587,
+          "reason": "hill_locked",
+          "score": [
+            12964,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 219,
+          "outcome": "wins",
+          "ticks": 4518,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            25632
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 208,
+          "outcome": "wins",
+          "ticks": 1941,
+          "reason": "eliminated",
+          "score": [
+            3269,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 193,
+          "outcome": "losses",
+          "ticks": 1984,
+          "reason": "eliminated",
+          "score": [
+            1152,
+            5060
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 164,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hp",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 188,
+          "outcome": "wins",
+          "ticks": 1986,
+          "reason": "eliminated",
+          "score": [
+            0,
+            200
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 200,
+          "outcome": "wins",
+          "ticks": 3021,
+          "reason": "eliminated",
+          "score": [
+            6876,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 188,
+          "outcome": "wins",
+          "ticks": 4781,
+          "reason": "hill_locked",
+          "score": [
+            8294,
+            9128
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 214,
+          "outcome": "wins",
+          "ticks": 1989,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 195,
+          "outcome": "wins",
+          "ticks": 1729,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 166,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            17216,
+            6692
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 189,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            7608,
+            17272
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 194,
+          "outcome": "wins",
+          "ticks": 1982,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 175,
+          "outcome": "wins",
+          "ticks": 4441,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            22512
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 218,
+          "outcome": "wins",
+          "ticks": 1916,
+          "reason": "eliminated",
+          "score": [
+            3115,
+            192
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 198,
+          "outcome": "wins",
+          "ticks": 1832,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3867
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 185,
+          "outcome": "wins",
+          "ticks": 2465,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 185,
+          "outcome": "losses",
+          "ticks": 2049,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 4541,
+          "reason": "hill_locked",
+          "score": [
+            9200,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 187,
+          "outcome": "losses",
+          "ticks": 4800,
+          "reason": "hp",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 170,
+          "outcome": "wins",
+          "ticks": 1911,
+          "reason": "eliminated",
+          "score": [
+            6508,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 185,
+          "outcome": "wins",
+          "ticks": 1740,
+          "reason": "eliminated",
+          "score": [
+            0,
+            5832
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 221,
+          "outcome": "wins",
+          "ticks": 2598,
+          "reason": "eliminated",
+          "score": [
+            296,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 218,
+          "outcome": "wins",
+          "ticks": 2452,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3840
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 178,
+          "outcome": "wins",
+          "ticks": 2011,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 175,
+          "outcome": "losses",
+          "ticks": 2188,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 201,
+          "outcome": "wins",
+          "ticks": 2979,
+          "reason": "eliminated",
+          "score": [
+            6360,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 187,
+          "outcome": "wins",
+          "ticks": 2269,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4200
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 178,
+          "outcome": "wins",
+          "ticks": 1447,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 242,
+          "outcome": "wins",
+          "ticks": 2047,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 177,
+          "outcome": "wins",
+          "ticks": 2683,
+          "reason": "eliminated",
+          "score": [
+            8896,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 186,
+          "outcome": "wins",
+          "ticks": 4171,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            16820
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 217,
+          "outcome": "wins",
+          "ticks": 3515,
+          "reason": "hill_locked",
+          "score": [
+            12860,
+            2576
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 171,
+          "outcome": "wins",
+          "ticks": 3277,
+          "reason": "eliminated",
+          "score": [
+            0,
+            11916
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 203,
+          "outcome": "wins",
+          "ticks": 1708,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 188,
+          "outcome": "wins",
+          "ticks": 1129,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 185,
+          "outcome": "losses",
+          "ticks": 4299,
+          "reason": "eliminated",
+          "score": [
+            3556,
+            616
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 211,
+          "outcome": "losses",
+          "ticks": 3466,
+          "reason": "eliminated",
+          "score": [
+            1392,
+            3364
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 190,
+          "outcome": "wins",
+          "ticks": 1498,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 186,
+          "outcome": "wins",
+          "ticks": 2085,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 178,
+          "outcome": "wins",
+          "ticks": 1970,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 228,
+          "outcome": "wins",
+          "ticks": 4468,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            8200
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 218,
+          "outcome": "wins",
+          "ticks": 3692,
+          "reason": "hill_locked",
+          "score": [
+            22872,
+            912
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 206,
+          "outcome": "losses",
+          "ticks": 1650,
+          "reason": "eliminated",
+          "score": [
+            498,
+            4722
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 230,
+          "outcome": "wins",
+          "ticks": 4411,
+          "reason": "hill_locked",
+          "score": [
+            30928,
+            377
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 236,
+          "outcome": "losses",
+          "ticks": 4172,
+          "reason": "eliminated",
+          "score": [
+            47,
+            28920
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 314,
+          "outcome": "wins",
+          "ticks": 1597,
+          "reason": "eliminated",
+          "score": [
+            9820,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 267,
+          "outcome": "wins",
+          "ticks": 1209,
+          "reason": "eliminated",
+          "score": [
+            0,
+            7096
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 237,
+          "outcome": "wins",
+          "ticks": 4111,
+          "reason": "hill_locked",
+          "score": [
+            28888,
+            167
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 178,
+          "outcome": "losses",
+          "ticks": 1641,
+          "reason": "eliminated",
+          "score": [
+            9,
+            9120
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 209,
+          "outcome": "wins",
+          "ticks": 4321,
+          "reason": "hill_locked",
+          "score": [
+            15988,
+            6220
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 180,
+          "outcome": "wins",
+          "ticks": 4651,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            17860
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 187,
+          "outcome": "losses",
+          "ticks": 2384,
+          "reason": "eliminated",
+          "score": [
+            4992,
+            4
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 271,
+          "outcome": "wins",
+          "ticks": 4531,
+          "reason": "hill_locked",
+          "score": [
+            10,
+            26376
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 171,
+          "outcome": "losses",
+          "ticks": 1386,
+          "reason": "eliminated",
+          "score": [
+            4361,
+            410
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 244,
+          "outcome": "wins",
+          "ticks": 2936,
+          "reason": "eliminated",
+          "score": [
+            409,
+            8203
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 213,
+          "outcome": "wins",
+          "ticks": 2461,
+          "reason": "eliminated",
+          "score": [
+            4128,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 191,
+          "outcome": "wins",
+          "ticks": 3205,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            17088
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 190,
+          "outcome": "losses",
+          "ticks": 1238,
+          "reason": "eliminated",
+          "score": [
+            1388,
+            4
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 196,
+          "outcome": "wins",
+          "ticks": 4401,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            22384
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 192,
+          "outcome": "wins",
+          "ticks": 2593,
+          "reason": "hill_locked",
+          "score": [
+            17668,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 162,
+          "outcome": "wins",
+          "ticks": 4661,
+          "reason": "hill_locked",
+          "score": [
+            1456,
+            50796
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 237,
+          "outcome": "wins",
+          "ticks": 3947,
+          "reason": "hill_locked",
+          "score": [
+            23656,
+            411
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 241,
+          "outcome": "wins",
+          "ticks": 2664,
+          "reason": "hill_locked",
+          "score": [
+            43,
+            12872
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 207,
+          "outcome": "wins",
+          "ticks": 3294,
+          "reason": "eliminated",
+          "score": [
+            20360,
+            162
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 224,
+          "outcome": "losses",
+          "ticks": 1017,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3952
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 182,
+          "outcome": "wins",
+          "ticks": 4050,
+          "reason": "hill_locked",
+          "score": [
+            33982,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 160,
+          "outcome": "wins",
+          "ticks": 4601,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            41492
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 319,
+          "outcome": "wins",
+          "ticks": 2036,
+          "reason": "eliminated",
+          "score": [
+            11164,
+            65
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 294,
+          "outcome": "wins",
+          "ticks": 3631,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            23960
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 220,
+          "outcome": "wins",
+          "ticks": 4601,
+          "reason": "hill_locked",
+          "score": [
+            27436,
+            456
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 594,
+          "reason": "eliminated",
+          "score": [
+            0,
+            1232
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 296,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill",
+          "score": [
+            25720,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 171,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            1640,
+            19588
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 322,
+          "outcome": "wins",
+          "ticks": 3244,
+          "reason": "eliminated",
+          "score": [
+            15232,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 291,
+          "outcome": "wins",
+          "ticks": 3984,
+          "reason": "eliminated",
+          "score": [
+            0,
+            21520
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 221,
+          "outcome": "wins",
+          "ticks": 3625,
+          "reason": "eliminated",
+          "score": [
+            25062,
+            208
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 199,
+          "outcome": "wins",
+          "ticks": 2021,
+          "reason": "eliminated",
+          "score": [
+            255,
+            12570
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 206,
+          "outcome": "losses",
+          "ticks": 1133,
+          "reason": "eliminated",
+          "score": [
+            2184,
+            4
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 178,
+          "outcome": "losses",
+          "ticks": 997,
+          "reason": "eliminated",
+          "score": [
+            4,
+            2056
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 259,
+          "outcome": "wins",
+          "ticks": 3751,
+          "reason": "hill_locked",
+          "score": [
+            23776,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 174,
+          "outcome": "wins",
+          "ticks": 4771,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            27272
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 181,
+          "outcome": "losses",
+          "ticks": 1800,
+          "reason": "eliminated",
+          "score": [
+            7158,
+            528
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 177,
+          "outcome": "losses",
+          "ticks": 1832,
+          "reason": "eliminated",
+          "score": [
+            795,
+            4255
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 285,
+          "outcome": "losses",
+          "ticks": 2090,
+          "reason": "eliminated",
+          "score": [
+            4240,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 175,
+          "outcome": "wins",
+          "ticks": 1486,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4768
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 185,
+          "outcome": "wins",
+          "ticks": 1470,
+          "reason": "eliminated",
+          "score": [
+            4278,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 171,
+          "outcome": "wins",
+          "ticks": 4781,
+          "reason": "hill_locked",
+          "score": [
+            8116,
+            13056
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 223,
+          "outcome": "wins",
+          "ticks": 3148,
+          "reason": "hill_locked",
+          "score": [
+            9920,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 213,
+          "outcome": "losses",
+          "ticks": 1724,
+          "reason": "eliminated",
+          "score": [
+            0,
+            5376
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 162,
+          "outcome": "wins",
+          "ticks": 4276,
+          "reason": "hill_locked",
+          "score": [
+            17184,
+            12988
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 163,
+          "outcome": "losses",
+          "ticks": 1347,
+          "reason": "eliminated",
+          "score": [
+            1956,
+            4816
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 202,
+          "outcome": "wins",
+          "ticks": 3036,
+          "reason": "hill_locked",
+          "score": [
+            14120,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 212,
+          "outcome": "wins",
+          "ticks": 2174,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4632
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 191,
+          "outcome": "wins",
+          "ticks": 1439,
+          "reason": "eliminated",
+          "score": [
+            3961,
+            116
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 1349,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3780
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 1249,
+          "reason": "eliminated",
+          "score": [
+            3074,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 175,
+          "outcome": "wins",
+          "ticks": 2785,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            16136
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 187,
+          "outcome": "wins",
+          "ticks": 2843,
+          "reason": "hill_locked",
+          "score": [
+            11752,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 173,
+          "outcome": "wins",
+          "ticks": 4088,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            4608
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 178,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            19300,
+            8544
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 169,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            7696,
+            18592
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 180,
+          "outcome": "wins",
+          "ticks": 4312,
+          "reason": "hill_locked",
+          "score": [
+            25520,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 174,
+          "outcome": "wins",
+          "ticks": 3811,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            26488
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 179,
+          "outcome": "losses",
+          "ticks": 1309,
+          "reason": "eliminated",
+          "score": [
+            452,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 165,
+          "outcome": "losses",
+          "ticks": 1509,
+          "reason": "eliminated",
+          "score": [
+            4,
+            1528
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 195,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            11338,
+            7680
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 176,
+          "outcome": "wins",
+          "ticks": 1596,
+          "reason": "eliminated",
+          "score": [
+            0,
+            6218
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 174,
+          "outcome": "losses",
+          "ticks": 1866,
+          "reason": "eliminated",
+          "score": [
+            4112,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 183,
+          "outcome": "losses",
+          "ticks": 1520,
+          "reason": "eliminated",
+          "score": [
+            4,
+            3640
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 213,
+          "outcome": "wins",
+          "ticks": 2718,
+          "reason": "hill_locked",
+          "score": [
+            16720,
+            56
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 195,
+          "outcome": "losses",
+          "ticks": 3294,
+          "reason": "eliminated",
+          "score": [
+            636,
+            16164
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 160,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            23108,
+            8324
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 161,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            7436,
+            22668
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 162,
+          "outcome": "losses",
+          "ticks": 1293,
+          "reason": "eliminated",
+          "score": [
+            2272,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 196,
+          "outcome": "losses",
+          "ticks": 1829,
+          "reason": "eliminated",
+          "score": [
+            4,
+            6632
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 190,
+          "outcome": "losses",
+          "ticks": 3468,
+          "reason": "eliminated",
+          "score": [
+            5800,
+            796
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 255,
+          "outcome": "losses",
+          "ticks": 2324,
+          "reason": "eliminated",
+          "score": [
+            520,
+            5924
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 183,
+          "outcome": "wins",
+          "ticks": 1473,
+          "reason": "eliminated",
+          "score": [
+            3120,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 207,
+          "outcome": "losses",
+          "ticks": 1496,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4472
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 213,
+          "outcome": "wins",
+          "ticks": 1621,
+          "reason": "eliminated",
+          "score": [
+            616,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 169,
+          "outcome": "wins",
+          "ticks": 1675,
+          "reason": "eliminated",
+          "score": [
+            0,
+            2240
+          ]
+        }
+      ],
+      "elapsedMs": 18241.6283,
+      "winRate": 0.7625,
+      "refusedPerGame": 197.4,
+      "profile": {
+        "helloCalls": 160,
+        "helloMaxMs": 12.244599999999991,
+        "tickCalls": 447331,
+        "tickP99Ms": 0.007500000001527951,
+        "tickMaxMs": 9.029700000000048,
+        "ticksOver08Ms": 15
+      }
+    },
+    {
+      "file": "controller.js",
+      "games": 160,
+      "wins": 116,
+      "losses": 43,
+      "draws": 1,
+      "errors": 0,
+      "aborted": 0,
+      "verified": 160,
+      "verificationFailed": 0,
+      "refused": 21,
+      "refusalReasons": {
+        "aim": 21
+      },
+      "dealt": 52241,
+      "taken": 56380,
+      "perOpponent": {
+        "brawler": {
+          "wins": 28,
+          "losses": 11,
+          "draws": 1
+        },
+        "holder": {
+          "wins": 36,
+          "losses": 4,
+          "draws": 0
+        },
+        "random": {
+          "wins": 31,
+          "losses": 9,
+          "draws": 0
+        },
+        "hunter": {
+          "wins": 21,
+          "losses": 19,
+          "draws": 0
+        }
+      },
+      "perFamily": {},
+      "gamesDetail": [
+        {
+          "opponent": "brawler",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4715,
+          "reason": "hill_locked",
+          "score": [
+            4615,
+            5043
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4778,
+          "reason": "hill_locked",
+          "score": [
+            4575,
+            4462
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hp",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2643,
+          "reason": "eliminated",
+          "score": [
+            0,
+            576
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 0,
+          "outcome": "draws",
+          "ticks": 1943,
+          "reason": "eliminated",
+          "score": [
+            912,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 1,
+          "outcome": "losses",
+          "ticks": 858,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1769,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1100,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4521,
+          "reason": "hill_locked",
+          "score": [
+            21804,
+            1108
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            7820,
+            8988
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1340,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1821,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4789,
+          "reason": "hill_locked",
+          "score": [
+            4928,
+            4984
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4438,
+          "reason": "hill_locked",
+          "score": [
+            6690,
+            4879
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 904,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1036,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4341,
+          "reason": "hill_locked",
+          "score": [
+            24752,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4414,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            24640
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1364,
+          "reason": "eliminated",
+          "score": [
+            2370,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1472,
+          "reason": "eliminated",
+          "score": [
+            0,
+            2586
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2162,
+          "reason": "eliminated",
+          "score": [
+            9008,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3870,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            26960
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1380,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1808,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1829,
+          "reason": "eliminated",
+          "score": [
+            3826,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1944,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4984
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1269,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1658,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            11638,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            5832,
+            10830
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4618,
+          "reason": "hill_locked",
+          "score": [
+            8422,
+            6960
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4616,
+          "reason": "hill_locked",
+          "score": [
+            6936,
+            8418
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1468,
+          "reason": "eliminated",
+          "score": [
+            2560,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1113,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            6037,
+            3100
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4471,
+          "reason": "hill_locked",
+          "score": [
+            6312,
+            4332
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1071,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1442,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1022,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "brawler",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1860,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4241,
+          "reason": "hill_locked",
+          "score": [
+            3925,
+            8603
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4412,
+          "reason": "hill_locked",
+          "score": [
+            6037,
+            4096
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hp",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4692,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            1304
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4654,
+          "reason": "hill_locked",
+          "score": [
+            1176,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1860,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2332,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1727,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2041,
+          "reason": "eliminated",
+          "score": [
+            3636,
+            20
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1373,
+          "reason": "eliminated",
+          "score": [
+            448,
+            2300
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4489,
+          "reason": "hill_locked",
+          "score": [
+            20792,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            10288
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2113,
+          "reason": "eliminated",
+          "score": [
+            1440,
+            192
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 4,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            4143,
+            5502
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2184,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 2117,
+          "reason": "eliminated",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4101,
+          "reason": "hill_locked",
+          "score": [
+            21672,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4161,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            14432
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1665,
+          "reason": "eliminated",
+          "score": [
+            2972,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2463,
+          "reason": "eliminated",
+          "score": [
+            0,
+            4568
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4753,
+          "reason": "hill_locked",
+          "score": [
+            288,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2862,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3864
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1692,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1845,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4781,
+          "reason": "hill_locked",
+          "score": [
+            9046,
+            6812
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2562,
+          "reason": "eliminated",
+          "score": [
+            0,
+            6564
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1449,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1612,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4561,
+          "reason": "hill_locked",
+          "score": [
+            8582,
+            304
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 1,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            152,
+            8742
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4727,
+          "reason": "hill_locked",
+          "score": [
+            8640,
+            7464
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4641,
+          "reason": "hill_locked",
+          "score": [
+            6236,
+            9044
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1710,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1130,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 3,
+          "outcome": "wins",
+          "ticks": 4561,
+          "reason": "hill_locked",
+          "score": [
+            4422,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4531,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            4392
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1499,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1648,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2246,
+          "reason": "eliminated",
+          "score": [
+            8,
+            0
+          ]
+        },
+        {
+          "opponent": "holder",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1591,
+          "reason": "eliminated",
+          "score": [
+            0,
+            8
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3498,
+          "reason": "hill_locked",
+          "score": [
+            17816,
+            1140
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 2510,
+          "reason": "eliminated",
+          "score": [
+            2973,
+            2193
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2671,
+          "reason": "eliminated",
+          "score": [
+            16808,
+            40
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4681,
+          "reason": "hill_locked",
+          "score": [
+            43,
+            33448
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1823,
+          "reason": "eliminated",
+          "score": [
+            9512,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1510,
+          "reason": "eliminated",
+          "score": [
+            0,
+            7928
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1290,
+          "reason": "eliminated",
+          "score": [
+            6320,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1641,
+          "reason": "eliminated",
+          "score": [
+            9,
+            9120
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4299,
+          "reason": "hill_locked",
+          "score": [
+            31456,
+            504
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3992,
+          "reason": "eliminated",
+          "score": [
+            0,
+            21758
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4681,
+          "reason": "hill_locked",
+          "score": [
+            12968,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4411,
+          "reason": "hill_locked",
+          "score": [
+            10,
+            28024
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1707,
+          "reason": "eliminated",
+          "score": [
+            4086,
+            281
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 3,
+          "outcome": "wins",
+          "ticks": 3493,
+          "reason": "hill_locked",
+          "score": [
+            114,
+            15079
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1945,
+          "reason": "eliminated",
+          "score": [
+            7032,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3271,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            19832
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 6,
+          "outcome": "losses",
+          "ticks": 1349,
+          "reason": "eliminated",
+          "score": [
+            796,
+            984
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4401,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            23984
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 712,
+          "reason": "eliminated",
+          "score": [
+            2758,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill",
+          "score": [
+            1544,
+            43086
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4021,
+          "reason": "hill_locked",
+          "score": [
+            22440,
+            464
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1505,
+          "reason": "eliminated",
+          "score": [
+            43,
+            7976
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2032,
+          "reason": "eliminated",
+          "score": [
+            9656,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 845,
+          "reason": "eliminated",
+          "score": [
+            4,
+            1400
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            12672,
+            500
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4601,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            41494
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1595,
+          "reason": "eliminated",
+          "score": [
+            8224,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3811,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            26464
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            15172,
+            3416
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2937,
+          "reason": "eliminated",
+          "score": [
+            0,
+            18558
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4661,
+          "reason": "hill_locked",
+          "score": [
+            11172,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4771,
+          "reason": "hill_locked",
+          "score": [
+            1640,
+            11704
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4591,
+          "reason": "hill_locked",
+          "score": [
+            29792,
+            88
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4094,
+          "reason": "eliminated",
+          "score": [
+            0,
+            21480
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2521,
+          "reason": "hill_locked",
+          "score": [
+            13812,
+            131
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3111,
+          "reason": "eliminated",
+          "score": [
+            141,
+            23260
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1133,
+          "reason": "eliminated",
+          "score": [
+            2184,
+            4
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 997,
+          "reason": "eliminated",
+          "score": [
+            4,
+            2056
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2651,
+          "reason": "hill_locked",
+          "score": [
+            17208,
+            0
+          ]
+        },
+        {
+          "opponent": "random",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4091,
+          "reason": "eliminated",
+          "score": [
+            88,
+            19580
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4010,
+          "reason": "hill_locked",
+          "score": [
+            5257,
+            1302
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 21,
+          "seed": 4203543429,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            5736,
+            5338
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1868,
+          "reason": "eliminated",
+          "score": [
+            2840,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 22,
+          "seed": 2563011894,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1464,
+          "reason": "eliminated",
+          "score": [
+            4,
+            3776
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1540,
+          "reason": "eliminated",
+          "score": [
+            1120,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 23,
+          "seed": 922480359,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 859,
+          "reason": "eliminated",
+          "score": [
+            0,
+            2008
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1400,
+          "reason": "eliminated",
+          "score": [
+            3144,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 24,
+          "seed": 3576916120,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1725,
+          "reason": "eliminated",
+          "score": [
+            0,
+            5384
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 4481,
+          "reason": "hill_locked",
+          "score": [
+            10380,
+            13324
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 25,
+          "seed": 1936384585,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1352,
+          "reason": "eliminated",
+          "score": [
+            836,
+            3716
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2201,
+          "reason": "eliminated",
+          "score": [
+            4092,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 26,
+          "seed": 295853050,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1765,
+          "reason": "eliminated",
+          "score": [
+            0,
+            5168
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1786,
+          "reason": "eliminated",
+          "score": [
+            3337,
+            104
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 27,
+          "seed": 2950288811,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 2788,
+          "reason": "eliminated",
+          "score": [
+            3669,
+            4683
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1881,
+          "reason": "eliminated",
+          "score": [
+            5448,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 28,
+          "seed": 1309757276,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2647,
+          "reason": "eliminated",
+          "score": [
+            0,
+            7736
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 2647,
+          "reason": "hill_locked",
+          "score": [
+            12924,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 29,
+          "seed": 3964193037,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4381,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            5552
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            9238,
+            8172
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 30,
+          "seed": 2323661502,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            7276,
+            9486
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4461,
+          "reason": "hill_locked",
+          "score": [
+            27544,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 31,
+          "seed": 683129967,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 3811,
+          "reason": "hill_locked",
+          "score": [
+            0,
+            26488
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1645,
+          "reason": "eliminated",
+          "score": [
+            560,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 32,
+          "seed": 3337565728,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1900,
+          "reason": "eliminated",
+          "score": [
+            0,
+            1616
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4661,
+          "reason": "hill_locked",
+          "score": [
+            11590,
+            6568
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 33,
+          "seed": 1697034193,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1709,
+          "reason": "eliminated",
+          "score": [
+            0,
+            7422
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1874,
+          "reason": "eliminated",
+          "score": [
+            3656,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 34,
+          "seed": 56502658,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1520,
+          "reason": "eliminated",
+          "score": [
+            4,
+            3640
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1815,
+          "reason": "eliminated",
+          "score": [
+            6462,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 35,
+          "seed": 2710938419,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            5992,
+            14942
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            10388,
+            8416
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 36,
+          "seed": 1070406884,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4721,
+          "reason": "hill_locked",
+          "score": [
+            8716,
+            10364
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1295,
+          "reason": "eliminated",
+          "score": [
+            2272,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 37,
+          "seed": 3724842645,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1819,
+          "reason": "eliminated",
+          "score": [
+            0,
+            6200
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 4800,
+          "reason": "hill_locked",
+          "score": [
+            12569,
+            385
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 38,
+          "seed": 2084311110,
+          "side": 1,
+          "refused": 3,
+          "outcome": "losses",
+          "ticks": 2250,
+          "reason": "eliminated",
+          "score": [
+            2324,
+            4574
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 0,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1476,
+          "reason": "eliminated",
+          "score": [
+            3120,
+            0
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 39,
+          "seed": 443779575,
+          "side": 1,
+          "refused": 0,
+          "outcome": "wins",
+          "ticks": 1099,
+          "reason": "eliminated",
+          "score": [
+            0,
+            3008
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 0,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1524,
+          "reason": "eliminated",
+          "score": [
+            1760,
+            4
+          ]
+        },
+        {
+          "opponent": "hunter",
+          "seedIndex": 40,
+          "seed": 3098215336,
+          "side": 1,
+          "refused": 0,
+          "outcome": "losses",
+          "ticks": 1850,
+          "reason": "eliminated",
+          "score": [
+            0,
+            6400
+          ]
+        }
+      ],
+      "elapsedMs": 17575.1087,
+      "winRate": 0.725,
+      "refusedPerGame": 0.13125,
+      "profile": {
+        "helloCalls": 160,
+        "helloMaxMs": 9.444100000000617,
+        "tickCalls": 462400,
+        "tickP99Ms": 0.008200000000215368,
+        "tickMaxMs": 3.28780000000188,
+        "ticksOver08Ms": 13
+      }
+    }
+  ]
+}

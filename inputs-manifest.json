@@ -1,0 +1,44 @@
+[
+  {
+    "file": "api-index.json",
+    "url": "https://api.battle.training/api",
+    "bytes": 10069,
+    "sha256": "5fbcb72ceaf195ffae17a3d3b0286385e4b0f8eda7dc30fcbe6e3672856b75b1"
+  },
+  {
+    "file": "rules-live.json",
+    "url": "https://api.battle.training/api/rules",
+    "bytes": 4553,
+    "sha256": "a375e142cd96f3d11c6c34ee9cf4a8b965fe146a4218c84b0e0b99c24c69efe1"
+  },
+  {
+    "file": "arena-sim.mjs",
+    "url": "https://api.battle.training/sdk/arena-sim.mjs",
+    "bytes": 202589,
+    "sha256": "e1bb4b8845628237f9a420ae9f248d3b99ba227094936a4769385b6d78c8184a"
+  },
+  {
+    "file": "local-test.mjs",
+    "url": "https://api.battle.training/sdk/local-test.mjs",
+    "bytes": 16021,
+    "sha256": "007c84da28ec3c8c5c42f64fcb240feb64fd596ba8c5d65d8b86c7337217ed67"
+  },
+  {
+    "file": "controller-api.md",
+    "url": "https://api.battle.training/docs/controller-api.md",
+    "bytes": 40362,
+    "sha256": "443a7f36ce39585f909c6069d09cace638db2dc80a9e7aa67c2dd290b9ae3673"
+  },
+  {
+    "file": "llms.txt",
+    "url": "https://api.battle.training/llms.txt",
+    "bytes": 19815,
+    "sha256": "c2971246dbf6a041cb5319abc74c3824eb2f4788c3a848f565d3b17e8c66e636"
+  },
+  {
+    "file": "house-starter.js",
+    "url": "https://api.battle.training/starters/controller.js",
+    "bytes": 5845,
+    "sha256": "3751398937e00b8d5c7124b9e7aa5c7ed83abcf51c050c010fcda65597237082"
+  }
+]

@@ -1,0 +1,6 @@
+vendor/
+vendor-current/
+.env*
+*.key
+replays/
+node_modules/
